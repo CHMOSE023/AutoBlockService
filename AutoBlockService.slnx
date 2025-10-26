@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AutoBlockService/AutoBlockService.csproj" Id="4cd25e3c-ca4e-4565-a78b-cb8775760deb" />
+</Solution>
